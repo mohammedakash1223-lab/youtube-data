@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T15:08:44.084917+00:00",
+  "generated_at": "2026-12-05T23:48:19.879524+00:00",
   "categories": [
     {
       "name": "home",
       "type": "song",
       "file": "home.json",
-      "count": 219
+      "count": 220
     },
     {
       "name": "recently_uploaded",
       "type": "song",
       "file": "recently_uploaded.json",
-      "count": 125
+      "count": 129
     },
     {
       "name": "indian_pop_music",
       "type": "song",
       "file": "indian_pop_music.json",
-      "count": 115
+      "count": 110
     },
     {
       "name": "haryanvi",
@@ -29,49 +29,49 @@
       "name": "punjabi",
       "type": "song",
       "file": "punjabi.json",
-      "count": 141
+      "count": 138
     },
     {
       "name": "storytelling",
       "type": "song",
       "file": "storytelling.json",
-      "count": 119
+      "count": 121
     },
     {
       "name": "music",
       "type": "song",
       "file": "music.json",
-      "count": 137
+      "count": 138
     },
     {
       "name": "gaming",
       "type": "song",
       "file": "gaming.json",
-      "count": 188
+      "count": 190
     },
     {
       "name": "news",
       "type": "song",
       "file": "news.json",
-      "count": 162
+      "count": 157
     },
     {
       "name": "sports",
       "type": "song",
       "file": "sports.json",
-      "count": 154
+      "count": 151
     },
     {
       "name": "fashion",
       "type": "song",
       "file": "fashion.json",
-      "count": 127
+      "count": 135
     },
     {
       "name": "bollywood_movies",
       "type": "movie",
       "file": "bollywood_movies.json",
-      "count": 77
+      "count": 76
     },
     {
       "name": "hollywood_movies",
@@ -83,7 +83,7 @@
       "name": "south_indian_movies",
       "type": "movie",
       "file": "south_indian_movies.json",
-      "count": 59
+      "count": 61
     },
     {
       "name": "punjabi_movies",
