@@ -24,51 +24,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "uMFBQSvUiyo",
-    "title": "FROSTBITE Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/uMFBQSvUiyo/hqdefault.jpg",
-    "duration": 124,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "bzGU0b5XAKc",
-    "title": "SACRIFICE Official Trailer (2026) Chris Evans, Anya Taylor-Joy",
-    "channel": "ONE Media",
-    "thumbnail": "https://i.ytimg.com/vi/bzGU0b5XAKc/hqdefault.jpg",
-    "duration": 128,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "Rsztt5qDj_A",
-    "title": "Fall 2: Deadpoint (2026) Official Trailer - Harriet Slater, Arsema Thomas",
-    "channel": "Lionsgate Movies",
-    "thumbnail": "https://i.ytimg.com/vi/Rsztt5qDj_A/hqdefault.jpg",
-    "duration": 80,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "yW3DHx51x-o",
-    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-    "channel": "Sony Pictures Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
-    "duration": 146,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "A7lyvgnDuDE",
-    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
-    "channel": "Paramount Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
-    "duration": 82,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "KsIH4VIRoB4",
-    "title": "River | Official Trailer 2",
+    "id": "ox8lEnsxDag",
+    "title": "River | Official Trailer",
     "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/KsIH4VIRoB4/hqdefault.jpg",
-    "duration": 156,
+    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
+    "duration": 113,
     "category": "hollywood_movies"
   },
   {
@@ -88,27 +48,75 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "pvm5gvobL5w",
-    "title": "Transformers: Rise of Unicron - New Official Teaser",
-    "channel": "Transformers: Rise of Unicron and Manolikas Studios",
-    "thumbnail": "https://i.ytimg.com/vi/pvm5gvobL5w/hqdefault.jpg",
-    "duration": 62,
+    "id": "7-H5jiGZeTM",
+    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+    "channel": "Warner Bros. and Legendary",
+    "thumbnail": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
+    "duration": 176,
     "category": "hollywood_movies"
   },
   {
-    "id": "ox8lEnsxDag",
-    "title": "River | Official Trailer",
-    "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
-    "duration": 113,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "jQHoAsDcjVU",
-    "title": "Karōshi (2027) Official Trailer - Teo Yoo, Isabel May, Giancarlo Esposito, Cynthia Erivo",
+    "id": "Rsztt5qDj_A",
+    "title": "Fall 2: Deadpoint (2026) Official Trailer - Harriet Slater, Arsema Thomas",
     "channel": "Lionsgate Movies",
-    "thumbnail": "https://i.ytimg.com/vi/jQHoAsDcjVU/hqdefault.jpg",
-    "duration": 106,
+    "thumbnail": "https://i.ytimg.com/vi/Rsztt5qDj_A/hqdefault.jpg",
+    "duration": 80,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "KsIH4VIRoB4",
+    "title": "River | Official Trailer 2",
+    "channel": "Universal Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/KsIH4VIRoB4/hqdefault.jpg",
+    "duration": 156,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "A7lyvgnDuDE",
+    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
+    "channel": "Paramount Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
+    "duration": 82,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "yW3DHx51x-o",
+    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+    "channel": "Sony Pictures Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
+    "duration": 146,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "oyY2__pwNXs",
+    "title": "THE BEST MOVIES 2026 (Trailers)",
+    "channel": "KinoCheck.com",
+    "thumbnail": "https://i.ytimg.com/vi/oyY2__pwNXs/hqdefault.jpg",
+    "duration": 6447,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "nwFU73IkvBo",
+    "title": "गॉडज़िला और कौंग: सुपरनोवा (Godzilla x Kong: Supernova) | Official Hindi Teaser Trailer",
+    "channel": "Warner Bros. India",
+    "thumbnail": "https://i.ytimg.com/vi/nwFU73IkvBo/hqdefault.jpg",
+    "duration": 184,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "bzGU0b5XAKc",
+    "title": "SACRIFICE Official Trailer (2026) Chris Evans, Anya Taylor-Joy",
+    "channel": "ONE Media",
+    "thumbnail": "https://i.ytimg.com/vi/bzGU0b5XAKc/hqdefault.jpg",
+    "duration": 128,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "uMFBQSvUiyo",
+    "title": "FROSTBITE Official Trailer (2026)",
+    "channel": "Movie Trailers Source",
+    "thumbnail": "https://i.ytimg.com/vi/uMFBQSvUiyo/hqdefault.jpg",
+    "duration": 124,
     "category": "hollywood_movies"
   },
   {
@@ -128,30 +136,6 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "XR0zx5NUu-I",
-    "title": "The Take | Official Teaser | Netflix",
-    "channel": "Netflix",
-    "thumbnail": "https://i.ytimg.com/vi/XR0zx5NUu-I/hqdefault.jpg",
-    "duration": 126,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "7-H5jiGZeTM",
-    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-    "channel": "Warner Bros. and Legendary",
-    "thumbnail": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
-    "duration": 176,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "4fn4UcgzRhg",
-    "title": "Beware Boiúna (2026) Official Trailer - Kiana Madeira, Jessica Rothe, Logan Marshall-Green",
-    "channel": "Lionsgate Movies and The Midnight Horror Society",
-    "thumbnail": "https://i.ytimg.com/vi/4fn4UcgzRhg/hqdefault.jpg",
-    "duration": 108,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "ZVkrhHebz1Q",
     "title": "THE UPRISING - Official Trailer [HD] - Only In Theaters September 10",
     "channel": "Focus Features",
@@ -160,75 +144,51 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "6O8MxphAFIQ",
-    "title": "Jumanji: Open World | Official Trailer | Exclusively In Cinemas on December 25th, 2026",
-    "channel": "Sony Pictures Entertainment India",
-    "thumbnail": "https://i.ytimg.com/vi/6O8MxphAFIQ/hqdefault.jpg",
-    "duration": 186,
+    "id": "XR0zx5NUu-I",
+    "title": "The Take | Official Teaser | Netflix",
+    "channel": "Netflix",
+    "thumbnail": "https://i.ytimg.com/vi/XR0zx5NUu-I/hqdefault.jpg",
+    "duration": 126,
     "category": "hollywood_movies"
   },
   {
-    "id": "4uzj1c_PFMM",
-    "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-    "channel": "Focus Features",
-    "thumbnail": "https://i.ytimg.com/vi/4uzj1c_PFMM/hqdefault.jpg",
-    "duration": 137,
+    "id": "Wb8Tq_HD4E8",
+    "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
+    "channel": "Marvel Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg",
+    "duration": 196,
     "category": "hollywood_movies"
   },
   {
-    "id": "vKRghpnFzx4",
-    "title": "THE AWAKENING Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/vKRghpnFzx4/hqdefault.jpg",
-    "duration": 111,
+    "id": "0z9o6EP6wvw",
+    "title": "Pendulum | Official Trailer (HD) | Vertical",
+    "channel": "Vertical",
+    "thumbnail": "https://i.ytimg.com/vi/0z9o6EP6wvw/hqdefault.jpg",
+    "duration": 109,
     "category": "hollywood_movies"
   },
   {
-    "id": "0sZ9Ta4Re3M",
-    "title": "ONE SURVIVOR Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/0sZ9Ta4Re3M/hqdefault.jpg",
-    "duration": 116,
+    "id": "oMeVvhr7GZw",
+    "title": "Trinity | Official Trailer | Netflix",
+    "channel": "Netflix",
+    "thumbnail": "https://i.ytimg.com/vi/oMeVvhr7GZw/hqdefault.jpg",
+    "duration": 117,
     "category": "hollywood_movies"
   },
   {
-    "id": "-w2zkCsxbqc",
-    "title": "THE SAVANT Official Trailer (2025) Jessica Chastain",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/-w2zkCsxbqc/hqdefault.jpg",
-    "duration": 161,
+    "id": "DC8LYmFn3TY",
+    "title": "THE SPIRAL | Official Trailer",
+    "channel": "Warner Bros.",
+    "thumbnail": "https://i.ytimg.com/vi/DC8LYmFn3TY/hqdefault.jpg",
+    "duration": 74,
     "category": "hollywood_movies"
   },
   {
-    "id": "1DmfjYJ7K_0",
-    "title": "THE AWAKENING Official Trailer (2026) Alice Eve, Kevin Spacey, Peter Stormare, Action Movie [4K]",
-    "channel": "Trailer Feed",
-    "thumbnail": "https://i.ytimg.com/vi/1DmfjYJ7K_0/hqdefault.jpg",
-    "duration": 170,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "_Wv9oLUe740",
-    "title": "Artificial - Official Teaser Trailer (2026) Andrew Garfield, Yura Borisov, Monica Barbaro",
-    "channel": "IGN",
-    "thumbnail": "https://i.ytimg.com/vi/_Wv9oLUe740/hqdefault.jpg",
-    "duration": 77,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "cwVE1qf6Ixs",
-    "title": "Mr. Irrelevant | Official Trailer (2026 Movie) - David Corenswet, Isabel May",
-    "channel": "Paramount Pictures and New York Giants",
-    "thumbnail": "https://i.ytimg.com/vi/cwVE1qf6Ixs/hqdefault.jpg",
-    "duration": 180,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "nwFU73IkvBo",
-    "title": "गॉडज़िला और कौंग: सुपरनोवा (Godzilla x Kong: Supernova) | Official Hindi Teaser Trailer",
-    "channel": "Warner Bros. India",
-    "thumbnail": "https://i.ytimg.com/vi/nwFU73IkvBo/hqdefault.jpg",
-    "duration": 184,
+    "id": "nufP15iN4GE",
+    "title": "IN THE GREY | Official Trailer | Only in Theaters May 15",
+    "channel": "Black Bear ",
+    "thumbnail": "https://i.ytimg.com/vi/nufP15iN4GE/hqdefault.jpg",
+    "duration": 141,
     "category": "hollywood_movies"
   },
   {
@@ -240,35 +200,51 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "fQ_W1nyv-5A",
+    "title": "YETI – (2026) Concept Trailer | Mythical Creature Movie",
+    "channel": "Foxstar Media",
+    "thumbnail": "https://i.ytimg.com/vi/fQ_W1nyv-5A/hqdefault.jpg",
+    "duration": 181,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "0Yq_FsMuP8U",
+    "title": "द ओडिसी (The Odyssey) | Official New Hindi Trailer (Universal Pictures) - HD",
+    "channel": "Universal Pictures India",
+    "thumbnail": "https://i.ytimg.com/vi/0Yq_FsMuP8U/hqdefault.jpg",
+    "duration": 146,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "4fn4UcgzRhg",
+    "title": "Beware Boiúna (2026) Official Trailer - Kiana Madeira, Jessica Rothe, Logan Marshall-Green",
+    "channel": "Lionsgate Movies and The Midnight Horror Society",
+    "thumbnail": "https://i.ytimg.com/vi/4fn4UcgzRhg/hqdefault.jpg",
+    "duration": 108,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "YCaTm3DmZwc",
+    "title": "JUMANJI: OPEN WORLD Official Trailer (2026) Dwayne Johnson, Jack Black Movie [4K]",
+    "channel": "Trailer Feed",
+    "thumbnail": "https://i.ytimg.com/vi/YCaTm3DmZwc/hqdefault.jpg",
+    "duration": 199,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "cwVE1qf6Ixs",
+    "title": "Mr. Irrelevant | Official Trailer (2026 Movie) - David Corenswet, Isabel May",
+    "channel": "Paramount Pictures and New York Giants",
+    "thumbnail": "https://i.ytimg.com/vi/cwVE1qf6Ixs/hqdefault.jpg",
+    "duration": 180,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "JeIy7WPpal4",
     "title": "One Last Fortune | Hollywood Full HD English Movie | Action Adventure Film | Criminal Mastermind",
     "channel": "Global Cinema",
     "thumbnail": "https://i.ytimg.com/vi/JeIy7WPpal4/hqdefault.jpg",
     "duration": 5332,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "U7O22MEsMJc",
-    "title": "Blackmarked | Hollywood Full HD English Movie | Secret Agent & Action Adventure Thriller Film",
-    "channel": "Titan Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/U7O22MEsMJc/hqdefault.jpg",
-    "duration": 6832,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "_vWrAV85JbE",
-    "title": "Princess of Thieves (2001) | Full Movie",
-    "channel": "True History of Robin Hood",
-    "thumbnail": "https://i.ytimg.com/vi/_vWrAV85JbE/hqdefault.jpg",
-    "duration": 5258,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "85zoUTvNMEM",
-    "title": "DEATH TERMINAL :: ( 2026 ) Jason Statham Full Action Movie | Full HD",
-    "channel": "Black Note Mantra and Silver Screen-T1",
-    "thumbnail": "https://i.ytimg.com/vi/85zoUTvNMEM/hqdefault.jpg",
-    "duration": 8720,
     "category": "hollywood_movies"
   },
   {
@@ -280,75 +256,19 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "LzwykPKNMpU",
-    "title": "The Mongoose 2027 | BLOCKBUSTER Movie 2027 | Top Action Movies Hollywood 2026 in English",
-    "channel": "MC Thu Huệ Chuyện Đêm",
-    "thumbnail": "https://i.ytimg.com/vi/LzwykPKNMpU/hqdefault.jpg",
-    "duration": 5412,
+    "id": "_vWrAV85JbE",
+    "title": "Princess of Thieves (2001) | Full Movie",
+    "channel": "True History of Robin Hood",
+    "thumbnail": "https://i.ytimg.com/vi/_vWrAV85JbE/hqdefault.jpg",
+    "duration": 5258,
     "category": "hollywood_movies"
   },
   {
-    "id": "MHEeF0ky9Yw",
-    "title": "THE SAVIOUR 5 - Jason Statham Full Action Thriller Movie In English | Hollywood Free English Movies",
-    "channel": "Blockbuster English Movies",
-    "thumbnail": "https://i.ytimg.com/vi/MHEeF0ky9Yw/hqdefault.jpg",
-    "duration": 5166,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "n4X6A-UYxmE",
-    "title": "Deadly Negotiation | Hollywood English Full HD Movie, Action Thriller | Full Movie | Bank Heist Film",
-    "channel": "Zovix – Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/n4X6A-UYxmE/hqdefault.jpg",
-    "duration": 5208,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "DnlaGzxLKW4",
-    "title": "Liam Neeson Premiere Movie 2025 | Full Action Hollywood Movie 2025 | Free English Movie Full HD",
-    "channel": "Broken Ebeez",
-    "thumbnail": "https://i.ytimg.com/vi/DnlaGzxLKW4/hqdefault.jpg",
-    "duration": 6613,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "JaMiPNwKmSQ",
-    "title": "Kevin Costner's UNDERGROUND SPY - Hollywood English Movie | Blockbuster Action Packed English Movie",
-    "channel": "Hollywood English Collection",
-    "thumbnail": "https://i.ytimg.com/vi/JaMiPNwKmSQ/hqdefault.jpg",
-    "duration": 6486,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "W1D0puderfs",
-    "title": "CHASE - Hollywood Action Full Movie | Free Movies | English Movie",
-    "channel": "Majestic Movies",
-    "thumbnail": "https://i.ytimg.com/vi/W1D0puderfs/hqdefault.jpg",
-    "duration": 5950,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "gDScgVvbdT4",
-    "title": "MISSION IMPOSSIBLE - 8 🔥| Latest Hollywood Action Thriller Movie in English | FULL HD",
-    "channel": "Hindi Dubbed TV",
-    "thumbnail": "https://i.ytimg.com/vi/gDScgVvbdT4/hqdefault.jpg",
-    "duration": 7063,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "Sqy3qsrWG90",
-    "title": "S.C.A.R. | Hollywood Full HD English Movie | Action Adventure Crime | Dangerous Criminals Film",
-    "channel": "Zovix Bengali",
-    "thumbnail": "https://i.ytimg.com/vi/Sqy3qsrWG90/hqdefault.jpg",
-    "duration": 6994,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "RcFW9ml2caI",
-    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
-    "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
-    "duration": 9051,
+    "id": "9JXJjBv94HA",
+    "title": "🔥 SHOOTER (2007) Full Movie | Mark Wahlberg | Hollywood Action Thriller | Full HD",
+    "channel": "SK CineVerse",
+    "thumbnail": "https://i.ytimg.com/vi/9JXJjBv94HA/hqdefault.jpg",
+    "duration": 7269,
     "category": "hollywood_movies"
   },
   {
@@ -360,27 +280,99 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "iTszzrYqyOw",
-    "title": "Resident Evil: The Final Chapter 2016 | FULL MOVIE ENGLISH MOVIES | Epic Zombie Apocalypse Action",
-    "channel": "WahNum Cinema",
-    "thumbnail": "https://i.ytimg.com/vi/iTszzrYqyOw/hqdefault.jpg",
-    "duration": 3755,
+    "id": "W1D0puderfs",
+    "title": "CHASE - Hollywood Action Full Movie | Free Movies | English Movie",
+    "channel": "Majestic Movies",
+    "thumbnail": "https://i.ytimg.com/vi/W1D0puderfs/hqdefault.jpg",
+    "duration": 5950,
     "category": "hollywood_movies"
   },
   {
-    "id": "O-7r0a_hgys",
-    "title": "😮 A MOVIE for Tonight You Won’t Be Able to Stop WATCHING! Oro Arrowhead | Adventure Movie",
-    "channel": "Plushollywood",
-    "thumbnail": "https://i.ytimg.com/vi/O-7r0a_hgys/hqdefault.jpg",
-    "duration": 6748,
+    "id": "n4X6A-UYxmE",
+    "title": "Deadly Negotiation | Hollywood English Full HD Movie, Action Thriller | Full Movie | Bank Heist Film",
+    "channel": "Zovix – Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/n4X6A-UYxmE/hqdefault.jpg",
+    "duration": 5208,
     "category": "hollywood_movies"
   },
   {
-    "id": "QlyoEAbu6zY",
-    "title": "Avengers: Doomsday 2027 | BLOCKBUSTER Movie 2027 | Top Action Movies Hollywood 2027 in English",
-    "channel": "MC Thu Huệ Truyện Ngủ Ngon",
-    "thumbnail": "https://i.ytimg.com/vi/QlyoEAbu6zY/hqdefault.jpg",
-    "duration": 8475,
+    "id": "JaMiPNwKmSQ",
+    "title": "Kevin Costner's UNDERGROUND SPY - Hollywood English Movie | Blockbuster Action Packed English Movie",
+    "channel": "Hollywood English Collection",
+    "thumbnail": "https://i.ytimg.com/vi/JaMiPNwKmSQ/hqdefault.jpg",
+    "duration": 6486,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "DnlaGzxLKW4",
+    "title": "Liam Neeson Premiere Movie 2025 | Full Action Hollywood Movie 2025 | Free English Movie Full HD",
+    "channel": "Broken Ebeez",
+    "thumbnail": "https://i.ytimg.com/vi/DnlaGzxLKW4/hqdefault.jpg",
+    "duration": 6613,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "MHEeF0ky9Yw",
+    "title": "THE SAVIOUR 5 - Jason Statham Full Action Thriller Movie In English | Hollywood Free English Movies",
+    "channel": "Blockbuster English Movies",
+    "thumbnail": "https://i.ytimg.com/vi/MHEeF0ky9Yw/hqdefault.jpg",
+    "duration": 5166,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "U7O22MEsMJc",
+    "title": "Blackmarked | Hollywood Full HD English Movie | Secret Agent & Action Adventure Thriller Film",
+    "channel": "Titan Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/U7O22MEsMJc/hqdefault.jpg",
+    "duration": 6832,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "RcFW9ml2caI",
+    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
+    "channel": "HollyTube",
+    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
+    "duration": 9051,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "gDScgVvbdT4",
+    "title": "MISSION IMPOSSIBLE - 8 🔥| Latest Hollywood Action Thriller Movie in English | FULL HD",
+    "channel": "Hindi Dubbed TV",
+    "thumbnail": "https://i.ytimg.com/vi/gDScgVvbdT4/hqdefault.jpg",
+    "duration": 7063,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "5uY-FuLoLlw",
+    "title": "Jackie Chan's KUNG FU NANNY Full Hollywood Movie | Comedy Action Movie Movie | Free English Movies",
+    "channel": "Star Entertainment Kids",
+    "thumbnail": "https://i.ytimg.com/vi/5uY-FuLoLlw/hqdefault.jpg",
+    "duration": 7254,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "Sqy3qsrWG90",
+    "title": "S.C.A.R. | Hollywood Full HD English Movie | Action Adventure Crime | Dangerous Criminals Film",
+    "channel": "Zovix Bengali",
+    "thumbnail": "https://i.ytimg.com/vi/Sqy3qsrWG90/hqdefault.jpg",
+    "duration": 6994,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "85zoUTvNMEM",
+    "title": "DEATH TERMINAL :: ( 2026 ) Jason Statham Full Action Movie | Full HD",
+    "channel": "Black Note Mantra and Silver Screen-T1",
+    "thumbnail": "https://i.ytimg.com/vi/85zoUTvNMEM/hqdefault.jpg",
+    "duration": 8720,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "UgvbB08TiyY",
+    "title": "Rich Girl Forced to Get a Real Job | Drama Thriller Movie| Based On True Story| Lifetime",
+    "channel": "Ip Sadykov04",
+    "thumbnail": "https://i.ytimg.com/vi/UgvbB08TiyY/hqdefault.jpg",
+    "duration": 4879,
     "category": "hollywood_movies"
   },
   {
@@ -392,27 +384,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "slcYOoanD_U",
-    "title": "JUMANJI 3 | New Hollywood (2026) Full Movie in Hindi Dubbed | Latest Hollywood Action HD Movie",
-    "channel": "Ryan Rank",
-    "thumbnail": "https://i.ytimg.com/vi/slcYOoanD_U/hqdefault.jpg",
-    "duration": 5911,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "_m1cHDLxEYo",
-    "title": "The Foreigner Movie Hindi Dubbed | Jackie Chan ",
-    "channel": "Deepened Music",
-    "thumbnail": "https://i.ytimg.com/vi/_m1cHDLxEYo/hqdefault.jpg",
-    "duration": 6622,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "_ej0COPzQFw",
-    "title": "Hollywood Hit Movie In Hindi Dubbed | Hollywood Adventure Movie | AHY | HD Full Movie",
-    "channel": "DRJ Records World",
-    "thumbnail": "https://i.ytimg.com/vi/_ej0COPzQFw/hqdefault.jpg",
-    "duration": 4544,
+    "id": "V4V8-9ySlI8",
+    "title": "Gene Hackman & Delroy Lindo In A Biggest Dangerous Robbery | Free Hollywood Bank Heist Action Movie",
+    "channel": "Hollywood Action",
+    "thumbnail": "https://i.ytimg.com/vi/V4V8-9ySlI8/hqdefault.jpg",
+    "duration": 6152,
     "category": "hollywood_movies"
   },
   {
@@ -424,6 +400,30 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "slcYOoanD_U",
+    "title": "JUMANJI 3 | New Hollywood (2026) Full Movie in Hindi Dubbed | Latest Hollywood Action HD Movie",
+    "channel": "Ryan Rank",
+    "thumbnail": "https://i.ytimg.com/vi/slcYOoanD_U/hqdefault.jpg",
+    "duration": 5911,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "iaBglaCCXg8",
+    "title": "-70° ICE AGE - Full Hollywood Action Movie Hindi Dubbed | Sara, Ted | Action Adventure Sci-Fi Movie",
+    "channel": "Rising Nova Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/iaBglaCCXg8/hqdefault.jpg",
+    "duration": 5839,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "_ej0COPzQFw",
+    "title": "Hollywood Hit Movie In Hindi Dubbed | Hollywood Adventure Movie | AHY | HD Full Movie",
+    "channel": "DRJ Records World",
+    "thumbnail": "https://i.ytimg.com/vi/_ej0COPzQFw/hqdefault.jpg",
+    "duration": 4544,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "sw1DcthXkMo",
     "title": "Rampage Full Movie in Hindi Dubbed 2026 |Latest Hollywood Scifi Action Adventure Full Movie in Hindi",
     "channel": "Starring Raghav Movies and 3 more",
@@ -432,19 +432,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "N97z_4qvhNw",
-    "title": "The Last Mission (2026) | Hollywood Full Movie Hindi Dubbed | Commando Action Thriller | 4K Ultra HD",
+    "id": "dWw217DSgGg",
+    "title": "Fatal Encounter (2026) Full Movie Hindi Dubbed | Crime Action Suspense Thriller | Hollywood HD",
     "channel": "Hollywood Hindi Dub",
-    "thumbnail": "https://i.ytimg.com/vi/N97z_4qvhNw/hqdefault.jpg",
-    "duration": 4846,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "p-TOigmliy4",
-    "title": "Break the Walls: Fight For Freedom | Full Movie Hindi Dubbed | Hindi Dubbed Movie | Full Movie 2026",
-    "channel": "Cobra 11: Dabang Police Force",
-    "thumbnail": "https://i.ytimg.com/vi/p-TOigmliy4/hqdefault.jpg",
-    "duration": 8012,
+    "thumbnail": "https://i.ytimg.com/vi/dWw217DSgGg/hqdefault.jpg",
+    "duration": 4980,
     "category": "hollywood_movies"
   },
   {
@@ -456,19 +448,35 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "UtF_26EUKo0",
-    "title": "Ground Zero (2026) | Hollywood Full Movie Hindi Dubbed | Survival Action Thriller | 4K Ultra HD",
-    "channel": "Hollywood Hindi Dub",
-    "thumbnail": "https://i.ytimg.com/vi/UtF_26EUKo0/hqdefault.jpg",
-    "duration": 5150,
+    "id": "p-TOigmliy4",
+    "title": "Break the Walls: Fight For Freedom | Full Movie Hindi Dubbed | Hindi Dubbed Movie | Full Movie 2026",
+    "channel": "Cobra 11: Dabang Police Force",
+    "thumbnail": "https://i.ytimg.com/vi/p-TOigmliy4/hqdefault.jpg",
+    "duration": 8012,
     "category": "hollywood_movies"
   },
   {
-    "id": "iaBglaCCXg8",
-    "title": "-70° ICE AGE - Full Hollywood Action Movie Hindi Dubbed | Sara, Ted | Action Adventure Sci-Fi Movie",
-    "channel": "Rising Nova Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/iaBglaCCXg8/hqdefault.jpg",
-    "duration": 5839,
+    "id": "N97z_4qvhNw",
+    "title": "The Last Mission (2026) | Hollywood Full Movie Hindi Dubbed | Commando Action Thriller | 4K Ultra HD",
+    "channel": "Hollywood Hindi Dub",
+    "thumbnail": "https://i.ytimg.com/vi/N97z_4qvhNw/hqdefault.jpg",
+    "duration": 4846,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "O1I2oDiabiE",
+    "title": "DEATH WARRANT | Hollywood Blockbuster Action Full Movie Hindi Dubbed | Jason, Hu Chen, Bassem",
+    "channel": "Kokko Media Hollywood ",
+    "thumbnail": "https://i.ytimg.com/vi/O1I2oDiabiE/hqdefault.jpg",
+    "duration": 5157,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "VGWzvM3rkXs",
+    "title": "THE MONGOLS - Hollywood Movie Hindi Dubbed | T. Altanshagai, B. Amarcanihan | Hindi Action Movie",
+    "channel": "Dimension Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/VGWzvM3rkXs/hqdefault.jpg",
+    "duration": 5262,
     "category": "hollywood_movies"
   },
   {
@@ -488,35 +496,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "HaagSSYeQJg",
-    "title": "2 HR 38 MIN  THE JUNGLE PHANTOM: LIZARD MAN — COMPLETE STORY.#SciFiMovie #FullSeries #LizardMan",
-    "channel": "Film Mood Curate (FMC)",
-    "thumbnail": "https://i.ytimg.com/vi/HaagSSYeQJg/hqdefault.jpg",
-    "duration": 9427,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "O1I2oDiabiE",
-    "title": "DEATH WARRANT | Hollywood Blockbuster Action Full Movie Hindi Dubbed | Jason, Hu Chen, Bassem",
-    "channel": "Kokko Media Hollywood ",
-    "thumbnail": "https://i.ytimg.com/vi/O1I2oDiabiE/hqdefault.jpg",
-    "duration": 5157,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "iF-jfDsOJ7E",
-    "title": "Avengers Endgame Core Full Movie Hindi Dubbed | Iron Man vs Thanos | Marvel Superhero Action Movie",
-    "channel": "Qamar Movies",
-    "thumbnail": "https://i.ytimg.com/vi/iF-jfDsOJ7E/hqdefault.jpg",
-    "duration": 7831,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "8eHCaytSUtY",
-    "title": " Avengers Doomsday :《A10x Better Version》 Hindi dubbed HD 2026 #avengersdoomsday  #hindidubbed ",
-    "channel": "Az1295 Superheroes",
-    "thumbnail": "https://i.ytimg.com/vi/8eHCaytSUtY/hqdefault.jpg",
-    "duration": 11814,
+    "id": "H1xWUDI2L0o",
+    "title": "LOST IN AFRICA - Hollywood Movie Hindi Dubbed | Alexandra Neldel, Max von Thun | Adventure Movie",
+    "channel": "Rising Nova Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/H1xWUDI2L0o/hqdefault.jpg",
+    "duration": 5534,
     "category": "hollywood_movies"
   },
   {
@@ -528,19 +512,19 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "dUJ8_l1QRVs",
-    "title": "Jackie Chan's ROB-B-HOOD Hollywood Movie Hindi Dubbed | Louis | Chinese Action Comedy Movie In Hindi",
+    "id": "WX9vX4hlKX4",
+    "title": "Jackie Chan In JAPANESE GANGSTER - Hollywood Movie Hindi Dubbed | Chinese Action Movie In Hindi",
     "channel": "Star Entertainment Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/dUJ8_l1QRVs/hqdefault.jpg",
-    "duration": 7265,
+    "thumbnail": "https://i.ytimg.com/vi/WX9vX4hlKX4/hqdefault.jpg",
+    "duration": 7106,
     "category": "hollywood_movies"
   },
   {
-    "id": "raKKz_zWqqE",
-    "title": "Ok Tara Full Movie In Hindi Dubbed | Dulquer Salmaan | Satvika | New South Indian Hindi Dubbed Movie",
-    "channel": "Miniplex Screen",
-    "thumbnail": "https://i.ytimg.com/vi/raKKz_zWqqE/hqdefault.jpg",
-    "duration": 7561,
+    "id": "E5yyemjIS7Y",
+    "title": "Rise of AI (2026) Full Movie Hindi Dubbed | Sci-Fi Action Thriller | Hollywood Movie HD | War Movie",
+    "channel": "Hollywood Hindi Dub",
+    "thumbnail": "https://i.ytimg.com/vi/E5yyemjIS7Y/hqdefault.jpg",
+    "duration": 4884,
     "category": "hollywood_movies"
   },
   {
@@ -549,6 +533,22 @@
     "channel": "Unique Screen",
     "thumbnail": "https://i.ytimg.com/vi/EK7BHp0-DRs/hqdefault.jpg",
     "duration": 7853,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "6ZOtVBuCNqo",
+    "title": "AFRICAN AVENGEMENT - Hollywood Movie Hindi Dubbed | Ryan, Scott | Hindi War Action Adventure Movie",
+    "channel": "Majestic Movies Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/6ZOtVBuCNqo/hqdefault.jpg",
+    "duration": 5339,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "ggHhb7yvMBY",
+    "title": "Secrets Of Ancient Temple\" (2026) | Hollywood Movie Hindi Dubbed | Historical War Movie | New Movie",
+    "channel": "Hollywood Scene Box",
+    "thumbnail": "https://i.ytimg.com/vi/ggHhb7yvMBY/hqdefault.jpg",
+    "duration": 7470,
     "category": "hollywood_movies"
   }
 ]
