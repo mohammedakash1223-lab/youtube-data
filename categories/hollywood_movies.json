@@ -8,14 +8,6 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "5HK3wimDxBI",
-    "title": "The Beekeeper 2 | Official Teaser Trailer",
-    "channel": "Amazon MGM Studios and 2 more",
-    "thumbnail": "https://i.ytimg.com/vi/5HK3wimDxBI/hqdefault.jpg",
-    "duration": 76,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "uO4wsV7HEUY",
     "title": "Above the Below (2026) Official Trailer - Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin",
     "channel": "Lionsgate Movies",
@@ -24,19 +16,27 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "ox8lEnsxDag",
-    "title": "River | Official Trailer",
-    "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
-    "duration": 113,
+    "id": "5HK3wimDxBI",
+    "title": "The Beekeeper 2 | Official Teaser Trailer",
+    "channel": "Amazon MGM Studios and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/5HK3wimDxBI/hqdefault.jpg",
+    "duration": 76,
     "category": "hollywood_movies"
   },
   {
-    "id": "bzGU0b5XAKc",
-    "title": "SACRIFICE Official Trailer (2026) Chris Evans, Anya Taylor-Joy",
-    "channel": "ONE Media",
-    "thumbnail": "https://i.ytimg.com/vi/bzGU0b5XAKc/hqdefault.jpg",
-    "duration": 128,
+    "id": "uMFBQSvUiyo",
+    "title": "FROSTBITE Official Trailer (2026)",
+    "channel": "Movie Trailers Source",
+    "thumbnail": "https://i.ytimg.com/vi/uMFBQSvUiyo/hqdefault.jpg",
+    "duration": 124,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "ivQZQM7gVgQ",
+    "title": "NEW MOVIE TRAILERS 2026 & 2027",
+    "channel": "KinoCheck.com",
+    "thumbnail": "https://i.ytimg.com/vi/ivQZQM7gVgQ/hqdefault.jpg",
+    "duration": 3724,
     "category": "hollywood_movies"
   },
   {
@@ -48,11 +48,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "uMFBQSvUiyo",
-    "title": "FROSTBITE Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/uMFBQSvUiyo/hqdefault.jpg",
-    "duration": 124,
+    "id": "ox8lEnsxDag",
+    "title": "River | Official Trailer",
+    "channel": "Universal Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
+    "duration": 113,
     "category": "hollywood_movies"
   },
   {
@@ -72,27 +72,19 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "ivQZQM7gVgQ",
-    "title": "NEW MOVIE TRAILERS 2026 & 2027",
-    "channel": "KinoCheck.com",
-    "thumbnail": "https://i.ytimg.com/vi/ivQZQM7gVgQ/hqdefault.jpg",
-    "duration": 3724,
+    "id": "NyoXp4lO9-c",
+    "title": "OMEGA Official Trailer (2026)",
+    "channel": "Movie Trailers Source",
+    "thumbnail": "https://i.ytimg.com/vi/NyoXp4lO9-c/hqdefault.jpg",
+    "duration": 104,
     "category": "hollywood_movies"
   },
   {
-    "id": "A7lyvgnDuDE",
-    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
-    "channel": "Paramount Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
-    "duration": 82,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "YCaTm3DmZwc",
-    "title": "JUMANJI: OPEN WORLD Official Trailer (2026) Dwayne Johnson, Jack Black Movie [4K]",
-    "channel": "Trailer Feed",
-    "thumbnail": "https://i.ytimg.com/vi/YCaTm3DmZwc/hqdefault.jpg",
-    "duration": 199,
+    "id": "yW3DHx51x-o",
+    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+    "channel": "Sony Pictures Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
+    "duration": 146,
     "category": "hollywood_movies"
   },
   {
@@ -104,6 +96,22 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "YCaTm3DmZwc",
+    "title": "JUMANJI: OPEN WORLD Official Trailer (2026) Dwayne Johnson, Jack Black Movie [4K]",
+    "channel": "Trailer Feed",
+    "thumbnail": "https://i.ytimg.com/vi/YCaTm3DmZwc/hqdefault.jpg",
+    "duration": 199,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "bzGU0b5XAKc",
+    "title": "SACRIFICE Official Trailer (2026) Chris Evans, Anya Taylor-Joy",
+    "channel": "ONE Media",
+    "thumbnail": "https://i.ytimg.com/vi/bzGU0b5XAKc/hqdefault.jpg",
+    "duration": 128,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "KsIH4VIRoB4",
     "title": "River | Official Trailer 2",
     "channel": "Universal Pictures",
@@ -112,11 +120,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "yW3DHx51x-o",
-    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-    "channel": "Sony Pictures Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
-    "duration": 146,
+    "id": "A7lyvgnDuDE",
+    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
+    "channel": "Paramount Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
+    "duration": 82,
     "category": "hollywood_movies"
   },
   {
@@ -136,14 +144,6 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "0sZ9Ta4Re3M",
-    "title": "ONE SURVIVOR Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/0sZ9Ta4Re3M/hqdefault.jpg",
-    "duration": 116,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "Rsztt5qDj_A",
     "title": "Fall 2: Deadpoint (2026) Official Trailer - Harriet Slater, Arsema Thomas",
     "channel": "Lionsgate Movies",
@@ -152,35 +152,19 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "rm46qaNjdkg",
-    "title": "HOLLOW TREES Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/rm46qaNjdkg/hqdefault.jpg",
-    "duration": 99,
+    "id": "DC8LYmFn3TY",
+    "title": "THE SPIRAL | Official Trailer",
+    "channel": "Warner Bros.",
+    "thumbnail": "https://i.ytimg.com/vi/DC8LYmFn3TY/hqdefault.jpg",
+    "duration": 74,
     "category": "hollywood_movies"
   },
   {
-    "id": "i36Zw32GfRQ",
-    "title": "Reminders of Him | Official Trailer",
-    "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/i36Zw32GfRQ/hqdefault.jpg",
-    "duration": 169,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "vKRghpnFzx4",
-    "title": "THE AWAKENING Official Trailer (2026)",
-    "channel": "Movie Trailers Source",
-    "thumbnail": "https://i.ytimg.com/vi/vKRghpnFzx4/hqdefault.jpg",
-    "duration": 111,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "Wb8Tq_HD4E8",
-    "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
-    "channel": "Marvel Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg",
-    "duration": 196,
+    "id": "1DmfjYJ7K_0",
+    "title": "THE AWAKENING Official Trailer (2026) Alice Eve, Kevin Spacey, Peter Stormare, Action Movie [4K]",
+    "channel": "Trailer Feed",
+    "thumbnail": "https://i.ytimg.com/vi/1DmfjYJ7K_0/hqdefault.jpg",
+    "duration": 170,
     "category": "hollywood_movies"
   },
   {
@@ -200,6 +184,22 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "nIw1O3zvOfE",
+    "title": "JUMANJI: OPEN WORLD - New Trailer (4K)",
+    "channel": "Sony Pictures Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/nIw1O3zvOfE/hqdefault.jpg",
+    "duration": 171,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "bclGccXlEI8",
+    "title": "Lucy 2 (2026) - First Trailer | Scarlett Johansson, Morgan Freeman - Concept Trailer",
+    "channel": "Ultimate Studios",
+    "thumbnail": "https://i.ytimg.com/vi/bclGccXlEI8/hqdefault.jpg",
+    "duration": 92,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "nwFU73IkvBo",
     "title": "गॉडज़िला और कौंग: सुपरनोवा (Godzilla x Kong: Supernova) | Official Hindi Teaser Trailer",
     "channel": "Warner Bros. India",
@@ -208,11 +208,19 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "nIw1O3zvOfE",
-    "title": "JUMANJI: OPEN WORLD - New Trailer (4K)",
-    "channel": "Sony Pictures Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/nIw1O3zvOfE/hqdefault.jpg",
-    "duration": 171,
+    "id": "7bU4ojt7WGU",
+    "title": "AVENGERS: DOOMSDAY New Trailer (2026) Extended",
+    "channel": "MovieGasm‍․com",
+    "thumbnail": "https://i.ytimg.com/vi/7bU4ojt7WGU/hqdefault.jpg",
+    "duration": 219,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "Wb8Tq_HD4E8",
+    "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
+    "channel": "Marvel Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg",
+    "duration": 196,
     "category": "hollywood_movies"
   },
   {
@@ -224,19 +232,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "JJt7FlLUUHA",
-    "title": "Street Fighter (2026) | Official Trailer | Watch At Home",
-    "channel": "Paramount Movies",
-    "thumbnail": "https://i.ytimg.com/vi/JJt7FlLUUHA/hqdefault.jpg",
-    "duration": 176,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "EVpDHKCbmlQ",
-    "title": "Avengers: Doomsday Final Trailer (2026)",
-    "channel": "Rotten Tomatoes Trailers",
-    "thumbnail": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
-    "duration": 206,
+    "id": "0Yq_FsMuP8U",
+    "title": "द ओडिसी (The Odyssey) | Official New Hindi Trailer (Universal Pictures) - HD",
+    "channel": "Universal Pictures India",
+    "thumbnail": "https://i.ytimg.com/vi/0Yq_FsMuP8U/hqdefault.jpg",
+    "duration": 146,
     "category": "hollywood_movies"
   },
   {
@@ -248,11 +248,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "5uY-FuLoLlw",
-    "title": "Jackie Chan's KUNG FU NANNY Full Hollywood Movie | Comedy Action Movie Movie | Free English Movies",
-    "channel": "Star Entertainment Kids",
-    "thumbnail": "https://i.ytimg.com/vi/5uY-FuLoLlw/hqdefault.jpg",
-    "duration": 7254,
+    "id": "2PjB6XFNW9g",
+    "title": "Death Clock | Ethan Hawke (Training Day) | ACTION | Full Movie in English💎",
+    "channel": "Boxoffice | NEW Full Movies in English",
+    "thumbnail": "https://i.ytimg.com/vi/2PjB6XFNW9g/hqdefault.jpg",
+    "duration": 5531,
     "category": "hollywood_movies"
   },
   {
@@ -272,54 +272,6 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "9JXJjBv94HA",
-    "title": "🔥 SHOOTER (2007) Full Movie | Mark Wahlberg | Hollywood Action Thriller | Full HD",
-    "channel": "SK CineVerse",
-    "thumbnail": "https://i.ytimg.com/vi/9JXJjBv94HA/hqdefault.jpg",
-    "duration": 7269,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "W1D0puderfs",
-    "title": "CHASE - Hollywood Action Full Movie | Free Movies | English Movie",
-    "channel": "Majestic Movies",
-    "thumbnail": "https://i.ytimg.com/vi/W1D0puderfs/hqdefault.jpg",
-    "duration": 5950,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "n4X6A-UYxmE",
-    "title": "Deadly Negotiation | Hollywood English Full HD Movie, Action Thriller | Full Movie | Bank Heist Film",
-    "channel": "Zovix – Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/n4X6A-UYxmE/hqdefault.jpg",
-    "duration": 5208,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "DnlaGzxLKW4",
-    "title": "Liam Neeson Premiere Movie 2025 | Full Action Hollywood Movie 2025 | Free English Movie Full HD",
-    "channel": "Broken Ebeez",
-    "thumbnail": "https://i.ytimg.com/vi/DnlaGzxLKW4/hqdefault.jpg",
-    "duration": 6613,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "lnG-VKDfKW4",
-    "title": "The Fallen Kingdom | Hollywood Epic Action Adventure | Latest Superhit Fantasy English Full Movie HD",
-    "channel": "Blue Orbit Media",
-    "thumbnail": "https://i.ytimg.com/vi/lnG-VKDfKW4/hqdefault.jpg",
-    "duration": 8537,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "MHEeF0ky9Yw",
-    "title": "THE SAVIOUR 5 - Jason Statham Full Action Thriller Movie In English | Hollywood Free English Movies",
-    "channel": "Blockbuster English Movies",
-    "thumbnail": "https://i.ytimg.com/vi/MHEeF0ky9Yw/hqdefault.jpg",
-    "duration": 5166,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "JaMiPNwKmSQ",
     "title": "Kevin Costner's UNDERGROUND SPY - Hollywood English Movie | Blockbuster Action Packed English Movie",
     "channel": "Hollywood English Collection",
@@ -336,35 +288,35 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "sRPo4tdIKlo",
-    "title": "CALL OF DUTY (2025) | English | Latest Hollywood Blockbuster Full Action Movie",
-    "channel": "Indo Overseas Films",
-    "thumbnail": "https://i.ytimg.com/vi/sRPo4tdIKlo/hqdefault.jpg",
-    "duration": 4705,
+    "id": "n4X6A-UYxmE",
+    "title": "Deadly Negotiation | Hollywood English Full HD Movie, Action Thriller | Full Movie | Bank Heist Film",
+    "channel": "Zovix – Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/n4X6A-UYxmE/hqdefault.jpg",
+    "duration": 5208,
     "category": "hollywood_movies"
   },
   {
-    "id": "iTszzrYqyOw",
-    "title": "Resident Evil: The Final Chapter 2016 | FULL MOVIE ENGLISH MOVIES | Epic Zombie Apocalypse Action",
-    "channel": "WahNum Cinema",
-    "thumbnail": "https://i.ytimg.com/vi/iTszzrYqyOw/hqdefault.jpg",
-    "duration": 3755,
+    "id": "MHEeF0ky9Yw",
+    "title": "THE SAVIOUR 5 - Jason Statham Full Action Thriller Movie In English | Hollywood Free English Movies",
+    "channel": "Blockbuster English Movies",
+    "thumbnail": "https://i.ytimg.com/vi/MHEeF0ky9Yw/hqdefault.jpg",
+    "duration": 5166,
     "category": "hollywood_movies"
   },
   {
-    "id": "RcFW9ml2caI",
-    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
-    "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
-    "duration": 9051,
+    "id": "Sqy3qsrWG90",
+    "title": "S.C.A.R. | Hollywood Full HD English Movie | Action Adventure Crime | Dangerous Criminals Film",
+    "channel": "Zovix Bengali",
+    "thumbnail": "https://i.ytimg.com/vi/Sqy3qsrWG90/hqdefault.jpg",
+    "duration": 6994,
     "category": "hollywood_movies"
   },
   {
-    "id": "rJV8OBBRVPY",
-    "title": "Terminator 3 Rise of the Machines 🔥 Full movie in English | Sharp picture & clear sound",
-    "channel": "Adbhut Duniya ",
-    "thumbnail": "https://i.ytimg.com/vi/rJV8OBBRVPY/hqdefault.jpg",
-    "duration": 6568,
+    "id": "9JXJjBv94HA",
+    "title": "🔥 SHOOTER (2007) Full Movie | Mark Wahlberg | Hollywood Action Thriller | Full HD",
+    "channel": "SK CineVerse",
+    "thumbnail": "https://i.ytimg.com/vi/9JXJjBv94HA/hqdefault.jpg",
+    "duration": 7269,
     "category": "hollywood_movies"
   },
   {
@@ -376,11 +328,43 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "gDScgVvbdT4",
-    "title": "MISSION IMPOSSIBLE - 8 🔥| Latest Hollywood Action Thriller Movie in English | FULL HD",
-    "channel": "Hindi Dubbed TV",
-    "thumbnail": "https://i.ytimg.com/vi/gDScgVvbdT4/hqdefault.jpg",
-    "duration": 7063,
+    "id": "RcFW9ml2caI",
+    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
+    "channel": "HollyTube",
+    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
+    "duration": 9051,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "SQLu41XIqSM",
+    "title": "THE WRONG MAN - Liam Neeson & January Jones | Hollywood Full Action English Movie | Free Movies",
+    "channel": "Black Screen Studio",
+    "thumbnail": "https://i.ytimg.com/vi/SQLu41XIqSM/hqdefault.jpg",
+    "duration": 6051,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "DnlaGzxLKW4",
+    "title": "Liam Neeson Premiere Movie 2025 | Full Action Hollywood Movie 2025 | Free English Movie Full HD",
+    "channel": "Broken Ebeez",
+    "thumbnail": "https://i.ytimg.com/vi/DnlaGzxLKW4/hqdefault.jpg",
+    "duration": 6613,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "p1T_8v6JbnQ",
+    "title": "MONSTER BUSTERS: AREA 51 - Full Hollywood Sci-Fi Action Horror Movie | English Movie | Free Movies",
+    "channel": "Majestic Movies",
+    "thumbnail": "https://i.ytimg.com/vi/p1T_8v6JbnQ/hqdefault.jpg",
+    "duration": 6606,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "W1D0puderfs",
+    "title": "CHASE - Hollywood Action Full Movie | Free Movies | English Movie",
+    "channel": "Majestic Movies",
+    "thumbnail": "https://i.ytimg.com/vi/W1D0puderfs/hqdefault.jpg",
+    "duration": 5950,
     "category": "hollywood_movies"
   },
   {
@@ -389,6 +373,30 @@
     "channel": "Global Cinema",
     "thumbnail": "https://i.ytimg.com/vi/VGY9SdynXrU/hqdefault.jpg",
     "duration": 5349,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "nqPhh5Eq5S0",
+    "title": "War of the Kingdoms | Full Hollywood Medieval Action Adventure Movie | English Fantasy Epic HD",
+    "channel": "HollyTube",
+    "thumbnail": "https://i.ytimg.com/vi/nqPhh5Eq5S0/hqdefault.jpg",
+    "duration": 5779,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "pwGpDY-BAj8",
+    "title": "Oraxis The Last Dune | Full HD Movie In English | Action Adventure Sci-Fi Thriller Hollywood Movies",
+    "channel": "Zovix Bengali",
+    "thumbnail": "https://i.ytimg.com/vi/pwGpDY-BAj8/hqdefault.jpg",
+    "duration": 7735,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "v8Po_2C4Mz8",
+    "title": "PARIS AFFAIR - Full Hollywood Movie Hindi Dubbed | Louis, Lily-Rose | Hindi Romantic Comedy Movie",
+    "channel": "Majestic Movies Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/v8Po_2C4Mz8/hqdefault.jpg",
+    "duration": 4438,
     "category": "hollywood_movies"
   },
   {
@@ -408,59 +416,11 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "_m1cHDLxEYo",
-    "title": "The Foreigner Movie Hindi Dubbed | Jackie Chan ",
-    "channel": "Deepened Music",
-    "thumbnail": "https://i.ytimg.com/vi/_m1cHDLxEYo/hqdefault.jpg",
-    "duration": 6622,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "v3VqJQNOcWo",
-    "title": "$30 MILLION HEIST - Full Hollywood Movie Hindi Dubbed | Travis Fimmel | Hindi Action Thriller Movie",
-    "channel": "Rising Nova Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/v3VqJQNOcWo/hqdefault.jpg",
-    "duration": 5837,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "_ej0COPzQFw",
     "title": "Hollywood Hit Movie In Hindi Dubbed | Hollywood Adventure Movie | AHY | HD Full Movie",
     "channel": "DRJ Records World",
     "thumbnail": "https://i.ytimg.com/vi/_ej0COPzQFw/hqdefault.jpg",
     "duration": 4544,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "O1I2oDiabiE",
-    "title": "DEATH WARRANT | Hollywood Blockbuster Action Full Movie Hindi Dubbed | Jason, Hu Chen, Bassem",
-    "channel": "Kokko Media Hollywood ",
-    "thumbnail": "https://i.ytimg.com/vi/O1I2oDiabiE/hqdefault.jpg",
-    "duration": 5157,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "v8Po_2C4Mz8",
-    "title": "PARIS AFFAIR - Full Hollywood Movie Hindi Dubbed | Louis, Lily-Rose | Hindi Romantic Comedy Movie",
-    "channel": "Majestic Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/v8Po_2C4Mz8/hqdefault.jpg",
-    "duration": 4438,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "dWw217DSgGg",
-    "title": "Fatal Encounter (2026) Full Movie Hindi Dubbed | Crime Action Suspense Thriller | Hollywood HD",
-    "channel": "Hollywood Hindi Dub",
-    "thumbnail": "https://i.ytimg.com/vi/dWw217DSgGg/hqdefault.jpg",
-    "duration": 4980,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "UPze-VyUd6I",
-    "title": "The Extraction (2026) Full Movie Hindi Dubbed | Commando Action Thriller | Hollywood Hindi Movie HD",
-    "channel": "Hollywood Hindi Dub",
-    "thumbnail": "https://i.ytimg.com/vi/UPze-VyUd6I/hqdefault.jpg",
-    "duration": 5118,
     "category": "hollywood_movies"
   },
   {
@@ -472,35 +432,51 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "BD7Chi3LASo",
-    "title": "G-Force (2009) Full Movie Hindi Dubbed | Action Comedy Adventure | Hollywood Movie Hindi",
-    "channel": "SCARY_MOVIES_90",
-    "thumbnail": "https://i.ytimg.com/vi/BD7Chi3LASo/hqdefault.jpg",
-    "duration": 4811,
+    "id": "v3VqJQNOcWo",
+    "title": "$30 MILLION HEIST - Full Hollywood Movie Hindi Dubbed | John F, Kelly | Hindi Action Thriller Movie",
+    "channel": "Rising Nova Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/v3VqJQNOcWo/hqdefault.jpg",
+    "duration": 5837,
     "category": "hollywood_movies"
   },
   {
-    "id": "k8CdPOUH7Nw",
-    "title": "Perfect Heist (2026) Full Movie Hindi Dubbed | Robbery Crime Action Thriller | Hollywood Movie HD",
-    "channel": "Cobra 11: Dabang Police Force",
-    "thumbnail": "https://i.ytimg.com/vi/k8CdPOUH7Nw/hqdefault.jpg",
-    "duration": 5150,
+    "id": "dWw217DSgGg",
+    "title": "Fatal Encounter (2026) Full Movie Hindi Dubbed | Crime Action Suspense Thriller | Hollywood HD",
+    "channel": "Hollywood Hindi Dub",
+    "thumbnail": "https://i.ytimg.com/vi/dWw217DSgGg/hqdefault.jpg",
+    "duration": 4980,
     "category": "hollywood_movies"
   },
   {
-    "id": "dUJ8_l1QRVs",
-    "title": "Jackie Chan's ROB-B-HOOD Hollywood Movie Hindi Dubbed | Louis | Chinese Action Comedy Movie In Hindi",
-    "channel": "Star Entertainment Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/dUJ8_l1QRVs/hqdefault.jpg",
-    "duration": 7265,
+    "id": "_m1cHDLxEYo",
+    "title": "The Foreigner Movie Hindi Dubbed | Jackie Chan ",
+    "channel": "Deepened Music",
+    "thumbnail": "https://i.ytimg.com/vi/_m1cHDLxEYo/hqdefault.jpg",
+    "duration": 6622,
     "category": "hollywood_movies"
   },
   {
-    "id": "6ZOtVBuCNqo",
-    "title": "AFRICAN AVENGEMENT - Hollywood Movie Hindi Dubbed | Ryan, Scott | Hindi War Action Adventure Movie",
+    "id": "O1I2oDiabiE",
+    "title": "DEATH WARRANT | Hollywood Blockbuster Action Full Movie Hindi Dubbed | Jason, Hu Chen, Bassem",
+    "channel": "Kokko Media Hollywood ",
+    "thumbnail": "https://i.ytimg.com/vi/O1I2oDiabiE/hqdefault.jpg",
+    "duration": 5157,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "FtRYAgDbv3Q",
+    "title": "HIGHLAND HORROR Full Hollywood Movie Hindi Dubbed | James, Scott | Hindi Horror Thriller Movie",
     "channel": "Majestic Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/6ZOtVBuCNqo/hqdefault.jpg",
-    "duration": 5339,
+    "thumbnail": "https://i.ytimg.com/vi/FtRYAgDbv3Q/hqdefault.jpg",
+    "duration": 6139,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "ZNDzrTfIYjU",
+    "title": "Inkheart (2026) Full Movie Hindi Dubbed | Brendan Fraser | Fantasy Adventure | HD",
+    "channel": "movie recap ",
+    "thumbnail": "https://i.ytimg.com/vi/ZNDzrTfIYjU/hqdefault.jpg",
+    "duration": 6362,
     "category": "hollywood_movies"
   },
   {
@@ -512,6 +488,14 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "UPze-VyUd6I",
+    "title": "The Extraction (2026) Full Movie Hindi Dubbed | Commando Action Thriller | Hollywood Hindi Movie HD",
+    "channel": "Hollywood Hindi Dub",
+    "thumbnail": "https://i.ytimg.com/vi/UPze-VyUd6I/hqdefault.jpg",
+    "duration": 5118,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "H1xWUDI2L0o",
     "title": "LOST IN AFRICA - Hollywood Movie Hindi Dubbed | Alexandra Neldel, Max von Thun | Adventure Movie",
     "channel": "Rising Nova Hindi",
@@ -520,11 +504,43 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "7wT7EORTlA8",
-    "title": "Wing Chun Warrior | Blockbuster Hindi Dubbed Action Movie | Superhit Kung Fu Action Thriller Film",
-    "channel": "Dishoom Films",
-    "thumbnail": "https://i.ytimg.com/vi/7wT7EORTlA8/hqdefault.jpg",
-    "duration": 4914,
+    "id": "6ZOtVBuCNqo",
+    "title": "AFRICAN AVENGEMENT - Hollywood Movie Hindi Dubbed | Ryan, Scott | Hindi War Action Adventure Movie",
+    "channel": "Majestic Movies Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/6ZOtVBuCNqo/hqdefault.jpg",
+    "duration": 5339,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "55VEEP53CBM",
+    "title": "BLACK MAGIC CASE: CHAPTER 1 - Full Hindi Dubbed Movie | Varalaxmi Sarathkumar | South Horror Movie",
+    "channel": "Jalsa Cinema",
+    "thumbnail": "https://i.ytimg.com/vi/55VEEP53CBM/hqdefault.jpg",
+    "duration": 8862,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "dUJ8_l1QRVs",
+    "title": "Jackie Chan's ROB-B-HOOD Hollywood Movie Hindi Dubbed | Louis | Chinese Action Comedy Movie In Hindi",
+    "channel": "Star Entertainment Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/dUJ8_l1QRVs/hqdefault.jpg",
+    "duration": 7265,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "k8CdPOUH7Nw",
+    "title": "Perfect Heist (2026) Full Movie Hindi Dubbed | Robbery Crime Action Thriller | Hollywood Movie HD",
+    "channel": "Cobra 11: Dabang Police Force",
+    "thumbnail": "https://i.ytimg.com/vi/k8CdPOUH7Nw/hqdefault.jpg",
+    "duration": 5150,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "BD7Chi3LASo",
+    "title": "G-Force (2009) Full Movie Hindi Dubbed | Action Comedy Adventure | Hollywood Movie Hindi",
+    "channel": "SCARY_MOVIES_90",
+    "thumbnail": "https://i.ytimg.com/vi/BD7Chi3LASo/hqdefault.jpg",
+    "duration": 4811,
     "category": "hollywood_movies"
   },
   {
@@ -533,22 +549,6 @@
     "channel": "Film Mood Curate (FMC)",
     "thumbnail": "https://i.ytimg.com/vi/HaagSSYeQJg/hqdefault.jpg",
     "duration": 9427,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "WX9vX4hlKX4",
-    "title": "Jackie Chan In JAPANESE GANGSTER - Hollywood Movie Hindi Dubbed | Chinese Action Movie In Hindi",
-    "channel": "Star Entertainment Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/WX9vX4hlKX4/hqdefault.jpg",
-    "duration": 7106,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "DIIj55GkU5g",
-    "title": "The Pioneer The Mysterious City | New Hindi Dubbed Action Movie | Chinese Action Movie in Hindi",
-    "channel": "Dishoom Films",
-    "thumbnail": "https://i.ytimg.com/vi/DIIj55GkU5g/hqdefault.jpg",
-    "duration": 4887,
     "category": "hollywood_movies"
   }
 ]
